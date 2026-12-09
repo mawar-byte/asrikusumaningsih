@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swarna Nusa – Tiket & Pengalaman Akhir Tahun 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b2233;--sea:#0e5a6b;--mist:#e8f2f3;--card:#fff;--red:#d7263d;--gold:#f2b134;--line:#cfdfe2;--mut:#51697a;--bg:#f3f8f8}
+@media(prefers-color-scheme:dark){:root{--ink:#eaf4f6;--card:#12303f;--mist:#0f2a37;--line:#244756;--mut:#9db7c2;--bg:#0a1f2b;--sea:#5cc2d3}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif}
+h1,h2,h3,.big{font-family:'Bricolage Grotesque',Georgia,serif;margin:0}
+header{background:#082b3a;color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:5}
+header b{font:800 20px 'Bricolage Grotesque',serif}
+button{font:inherit;cursor:pointer}
+.btn{background:var(--red);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-weight:600}
+.btn.g{background:var(--gold);color:#2a1d00}
+.btn.o{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.hero{background:linear-gradient(160deg,#082b3a 55%,#0e5a6b);color:#fff;padding:36px 20px 70px;text-align:center}
+.hero h1{font-size:clamp(30px,6vw,54px);font-weight:800;max-width:800px;margin:0 auto}
+.hero p{opacity:.85;max-width:560px;margin:10px auto 22px}
+.cd{display:flex;gap:10px;justify-content:center}
+.cd div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:10px 14px;min-width:72px}
+.cd .big{font-size:34px;font-weight:800;color:var(--gold);display:block;line-height:1.1}
+.cd small{font-size:12px;opacity:.8}
+.wrap{max-width:1100px;margin:-40px auto 40px;padding:0 16px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:6px;background:var(--card);border-radius:14px 14px 0 0;border:1px solid var(--line);border-bottom:0}
+.tabs button{flex:1;min-width:92px;background:none;border:0;padding:10px;border-radius:10px;font-weight:600;color:var(--mut)}
+.tabs button.on{background:var(--sea);color:#fff}
+.bar{background:var(--card);border:1px solid var(--line);border-radius:0 0 14px 14px;padding:14px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px}
+.bar input,.bar select,.f input,.f select{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.chips button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:6px 14px}
+.chips button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.promo{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:20px 0}
+.promo div{border-radius:12px;padding:14px;background:var(--gold);color:#2a1d00}
+.promo div:nth-child(2){background:var(--red);color:#fff}.promo div:nth-child(3){background:var(--sea);color:#fff}
+.promo b{font:800 22px 'Bricolage Grotesque',serif;display:block}
+.promo code{background:rgba(0,0,0,.2);padding:2px 8px;border-radius:6px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px}
+.it{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.it h3{font-size:18px}.it .m{color:var(--mut);font-size:14px}
+.it .row{display:flex;justify-content:space-between;align-items:end;margin-top:auto;gap:8px}
+.pr{font:800 20px 'Bricolage Grotesque',serif;color:var(--red)}
+.pr s{display:block;color:var(--mut);font:400 12px Figtree}
+.tag{align-self:flex-start;background:var(--mist);color:var(--sea);border-radius:6px;padding:1px 8px;font-size:12px;font-weight:600}
+.heart{background:none;border:0;font-size:20px}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;z-index:10;padding:14px}
+.ov.on{display:flex}
+.md{background:var(--card);border-radius:16px;max-width:460px;width:100%;max-height:92vh;overflow:auto;padding:20px}
+.f{display:grid;gap:10px;margin:12px 0}
+.f label{font-size:14px;color:var(--mut)}
+.dr{justify-content:flex-end;align-items:stretch}.dr .md{max-width:400px;border-radius:16px 0 0 16px;height:100%;max-height:none}
+.ci{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.tot{display:flex;justify-content:space-between;font-weight:600;padding:3px 0}
+.tk{border:2px dashed var(--sea);border-radius:12px;padding:12px;margin:10px 0}
+.qr{width:70px;height:70px;background:conic-gradient(var(--ink) 25%,transparent 0 50%,var(--ink) 0 75%,transparent 0) 0 0/14px 14px;border:4px solid var(--ink)}
+.pm{display:flex;gap:8px;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:8px;margin-top:4px;font-size:14px;cursor:pointer}.pm small{margin-left:auto;color:var(--mut)}.pm input{width:auto}
+header{flex-wrap:wrap;gap:8px}.sb{padding:5px 10px;font-size:13px;border-radius:8px;margin:6px 6px 0 0;text-decoration:none;display:inline-block}
+.btn:disabled{opacity:.5;cursor:not-allowed}.tk svg{width:96px;height:96px;flex:none}
+.seat{width:34px;height:34px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}.seat.on{background:var(--sea);color:#fff}.seat:disabled{opacity:.3}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:20px}
+@media(max-width:640px){.bar{grid-template-columns:1fr}.cd div{min-width:60px;padding:8px}}
+@media(prefers-reduced-motion:no-preference){.cd .big{transition:transform .2s}}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+</head>
+<body>
+<header><b>✦ Swarna Nusa <small style="font:400 12px Figtree;opacity:.7;margin-left:6px">tiket & pengalaman</small></b><div><button class="btn o" style="color:#fff;border-color:#4a7283" onclick="openWish()">♥ <span id="wc">0</span></button> <button class="btn o" style="color:#fff;border-color:#4a7283" onclick="sch()">Cek jadwal</button> <button class="btn o" style="color:#fff;border-color:#4a7283" onclick="showOr()">Pesanan (<span id="oc">0</span>)</button> <button class="btn g" onclick="openCart()">Keranjang (<span id="cc">0</span>)</button></div></header>
+
+<section class="hero">
+<h1>Swarna Nusa: tutup 2026 dengan perjalanan emas dari Sabang sampai Merauke</h1>
+<p>Transportasi, hotel, wisata, konser, bioskop, olahraga, dan sewa mobil dalam satu tempat. Harga mulai dari Rp12.000.</p>
+<div class="cd" aria-label="Hitung mundur Tahun Baru 2027"><div><span class="big" id="d">0</span><small>hari</small></div><div><span class="big" id="h">0</span><small>jam</small></div><div><span class="big" id="mi">0</span><small>menit</small></div><div><span class="big" id="s">0</span><small>detik</small></div></div>
+</section>
+
+<main class="wrap">
+<div class="tabs" id="tabs" role="tablist"></div>
+<div class="bar">
+<input id="q" placeholder="Cari kota, rute, atau destinasi…" aria-label="Cari">
+<select id="sort" aria-label="Urutkan"><option value="0">Urutkan: Rekomendasi</option><option value="1">Harga terendah</option><option value="2">Harga tertinggi</option></select>
+<select id="dt" aria-label="Tanggal"></select>
+</div>
+<div class="chips" id="chips"></div>
+<div class="promo">
+<div><b>AKHIR26</b>Diskon 15% semua tiket, maks. Rp300.000. Kode: <code>AKHIR26</code></div>
+<div><b>NATARU</b>Diskon 10% khusus Pesawat &amp; Kapal. Kode: <code>NATARU</code></div>
+<div><b>LIBURAN</b>Potongan Rp100.000 paket wisata di atas Rp1 juta. Kode: <code>LIBURAN</code></div>
+</div>
+<div id="count" style="color:var(--mut);margin-bottom:8px"></div>
+<div class="grid" id="grid"></div>
+<footer>Harga adalah estimasi per orang sekali jalan (sudah termasuk pajak) dan dapat berubah sesuai musim, maskapai, serta operator. Aplikasi ini versi demo: pembayaran belum benar-benar diproses.</footer>
+</main>
+
+<div class="ov" id="ovb"><div class="md" id="mb"></div></div>
+<div class="ov dr" id="ovc"><div class="md" id="mc"></div></div>
+
+<script>
+const IS={SUM:"Sumatra",LPG:"Lampung",JAW:"Jawa",BNT:"Bali & Nusa Tenggara",KAL:"Kalimantan",SUL:"Sulawesi",MAL:"Maluku",PAP:"Papua"};
+const CATS={
+ pesawat:{n:"✈ Pesawat",cl:[["Lion Air",.9],["Citilink",1],["Batik Air",1.1],["Garuda Indonesia",1.35]],u:"/orang",
+ d:`Jakarta|Banda Aceh|1900000|3j 10m|SUM;Jakarta|Medan|1350000|2j 25m|SUM;Jakarta|Padang|1200000|1j 55m|SUM;Jakarta|Pekanbaru|1300000|2j 5m|SUM;Jakarta|Palembang|850000|1j 10m|SUM;Jakarta|Batam|1100000|1j 55m|SUM;Jakarta|Denpasar|1150000|2j 10m|BNT;Jakarta|Lombok|1500000|2j 30m|BNT;Jakarta|Labuan Bajo|2100000|3j 15m|BNT;Jakarta|Kupang|2200000|3j 50m|BNT;Surabaya|Denpasar|750000|1j 10m|BNT;Jakarta|Yogyakarta|950000|1j 15m|JAW;Jakarta|Surabaya|1000000|1j 35m|JAW;Jakarta|Pontianak|1100000|1j 40m|KAL;Jakarta|Banjarmasin|1300000|2j|KAL;Jakarta|Balikpapan|1600000|2j 15m|KAL;Jakarta|Makassar|1700000|2j 50m|SUL;Jakarta|Manado|2300000|3j 40m|SUL;Jakarta|Palu|2400000|3j 10m|SUL;Jakarta|Kendari|2300000|3j 10m|SUL;Makassar|Ambon|1500000|1j 50m|MAL;Jakarta|Ambon|2900000|4j 20m|MAL;Jakarta|Ternate|3400000|4j 35m|MAL;Jakarta|Sorong|3700000|5j 5m|PAP;Jakarta|Jayapura|4200000|6j 10m|PAP;Makassar|Jayapura|3100000|3j 30m|PAP;Jakarta|Timika|4000000|5j 40m|PAP;Medan|Batam|900000|1j 20m|SUM`},
+ kereta:{n:"🚆 Kereta",cl:[["Ekonomi",.6],["Bisnis",.8],["Eksekutif",1],["Luxury",1.6]],u:"/orang",
+ d:`Gambir|Bandung|150000|3j 10m|JAW;Gambir|Yogyakarta|450000|7j|JAW;Gambir|Semarang|380000|5j 20m|JAW;Gambir|Surabaya Pasar Turi|600000|8j 30m|JAW;Bandung|Yogyakarta|300000|6j|JAW;Surabaya|Malang|120000|2j 40m|JAW;Surabaya|Banyuwangi|160000|6j|JAW;Halim|Tegalluar (Whoosh)|250000|45m|JAW;Medan|Kualanamu (Bandara)|100000|45m|SUM;Palembang|Tj. Karang (Lampung)|130000|9j|LPG;Padang|Pariaman|10000|1j|SUM;Makassar|Maros (Trans Sulawesi)|20000|35m|SUL;Tanjung Karang|Kertapati (Palembang)|120000|9j|LPG;Tanjung Karang|Baturaja|90000|6j|LPG;Tanjung Karang|Prabumulih|110000|7j|LPG`},
+ kapal:{n:"🚢 Kapal",cl:[["Ekonomi",.5],["Kelas II",.8],["Kelas I",1],["VIP",1.5]],u:"/orang",
+ d:`Merak|Bakauheni|65000|2j 30m|LPG;Ketapang|Gilimanuk|12000|45m|BNT;Padangbai|Lembar|50000|4j|BNT;Tj. Priok|Belawan (Medan)|520000|3 hari|SUM;Jakarta|Batam|360000|2 hari|SUM;Jakarta|Pontianak|430000|2 hari|KAL;Surabaya|Balikpapan|380000|2 hari|KAL;Surabaya|Makassar|400000|2 hari|SUL;Surabaya|Kupang|500000|3 hari|BNT;Makassar|Ambon|520000|2 hari|MAL;Makassar|Sorong|780000|3 hari|PAP;Bitung|Ternate|270000|1 hari|MAL;Sorong|Jayapura|650000|3 hari|PAP;Ambon|Banda Neira|180000|10j|MAL;Bakauheni|Merak|65000|2j 30m|LPG;Canti (Kalianda)|Pulau Sebesi|70000|1j 30m|LPG;Ketapang (Pesawaran)|Pulau Pahawang|40000|40m|LPG;Kota Agung|Pulau Tabuan|60000|1j|LPG`},
+ bus:{n:"🚌 Bus",cl:[["Reguler",.6],["Executive",1],["Sleeper",1.4]],u:"/orang",
+ d:`Jakarta|Bandung|90000|3j 30m|JAW;Jakarta|Yogyakarta|300000|10j|JAW;Jakarta|Surabaya|400000|14j|JAW;Jakarta|Palembang|450000|18j|SUM;Jakarta|Medan|1200000|50j|SUM;Padang|Medan|330000|16j|SUM;Pekanbaru|Padang|180000|6j|SUM;Denpasar|Surabaya|330000|11j|BNT;Balikpapan|Samarinda|60000|2j 30m|KAL;Pontianak|Singkawang|60000|3j|KAL;Makassar|Tana Toraja|180000|8j|SUL;Manado|Gorontalo|220000|10j|SUL;Bandar Lampung|Jakarta (Kalideres)|250000|8j|LPG;Bandar Lampung|Bandung|300000|12j|LPG;Bandar Lampung|Yogyakarta|450000|20j|LPG;Bandar Lampung|Palembang|220000|9j|LPG;Bandar Lampung|Bengkulu|350000|14j|LPG;Bandar Lampung|Jambi|380000|17j|LPG;Bandar Lampung|Padang|550000|26j|LPG;Bandar Lampung|Bakauheni|60000|2j 30m|LPG;Bandar Lampung|Metro|35000|1j 15m|LPG;Bandar Lampung|Kotabumi|60000|2j 30m|LPG;Bandar Lampung|Liwa (Lampung Barat)|100000|5j|LPG;Menggala|Bandar Lampung|120000|5j|LPG;Menggala|Palembang|180000|7j|LPG;Bandar Lampung|Bandara Radin Inten II (shuttle)|40000|50m|LPG`},
+ wisata:{n:"🏝 Paket Wisata",cl:[["Standar",1],["Premium",1.5],["Private",2.2]],u:"/paket",
+ d:`Raja Ampat|4H3M, speedboat & homestay|7900000||PAP;Labuan Bajo|3H2M, Pulau Komodo & Padar|3200000||BNT;Bali|4H3M, Ubud, Uluwatu, Nusa Penida|3600000||BNT;Lombok & Gili|3H2M, snorkeling 3 Gili|2400000||BNT;Gunung Bromo|2H1M, sunrise & Ijen|1100000||JAW;Yogyakarta|3H2M, Borobudur & Prambanan|1800000||JAW;Danau Toba|3H2M, Samosir & Berastagi|2100000||SUM;Wakatobi|4H3M, diving & snorkeling|6500000||SUL;Bunaken|3H2M, snorkeling & kuliner Manado|3400000||SUL;Tana Toraja|4H3M, rumah adat & Kete Kesu|3900000||SUL;Derawan|4H3M, Maratua & ubur-ubur|5200000||KAL;Banda Neira|4H3M, sejarah & diving|5800000||MAL;Pulau Pahawang|2H1M, snorkeling & homestay|650000||LPG;Anak Krakatau|2H1M, dari Canti, trekking kawah|1500000||LPG;Teluk Kiluan|3H2M, lumba-lumba & snorkeling|1600000||LPG;Way Kambas|2H1M, safari gajah|750000||LPG;Pulau Sebesi|3H2M, snorkeling & view Krakatau|1100000||LPG;Pantai Tanjung Setia|3H2M, surfing Pesisir Barat|1400000||LPG;Kota Bandar Lampung|1 hari, Menara Siger & kuliner|350000||LPG;Bukittinggi & Ngarai Sianok|3H2M, Jam Gadang & Danau Maninjau|2000000||SUM;Sabang Pulau Weh|4H3M, diving & Tugu Nol Km|3500000||SUM;Belitung|3H2M, pantai granit & hopping island|2600000||SUM;Mentawai|5H4M, surfing & desa adat|6500000||SUM;Gunung Kerinci|3H2M, Danau Gunung Tujuh|1800000||SUM;Palembang|2H1M, Ampera, Pulau Kemaro & kuliner|900000||SUM`},
+ tiket:{n:"🎡 Tiket Masuk & Event",cl:[["Weekday",.85],["Weekend",1],["Malam Tahun Baru",1.8]],u:"/tiket",
+ d:`Dunia Fantasi|Jakarta, wahana|275000||JAW;Taman Safari|Bogor, drive-thru|230000||JAW;Candi Borobudur|Magelang, naik candi|455000||JAW;Jatim Park 3|Batu, Malang|130000||JAW;Trans Studio|Bandung, indoor|250000||JAW;Garuda Wisnu Kencana|Bali, taman budaya|125000||BNT;Waterbom Bali|Kuta, waterpark|600000||BNT;Countdown 2027 Monas|Jakarta, panggung musik|150000||JAW;Pesta Kembang Api Ancol|Jakarta, malam 31 Des|120000||JAW;Pantai Sanur Festival|Bali, konser pantai|175000||BNT;Jam Gadang Fest|Bukittinggi, parade|50000||SUM;Pantai Losari Fest|Makassar, kembang api|75000||SUL;Taman Nasional Way Kambas|Lampung Timur, atraksi gajah|50000||LPG;Pantai Mutun|Pesawaran, tiket masuk pantai|20000||LPG;Menara Siger|Bakauheni, ikon Lampung|25000||LPG;Lembah Hijau|Bandar Lampung, taman rekreasi|40000||LPG`} ,
+ konser:{n:"🎤 Konser & Festival",cl:[["Festival",1],["Tribun",1.6],["VIP",2.8]],u:"/tiket",
+ d:`Java Jazz Festival|JIExpo Jakarta|950000||JAW;Djakarta Warehouse Project|Jakarta, EDM|1400000||JAW;Synchronize Fest|Jakarta, lintas genre|450000||JAW;Prambanan Jazz|Yogyakarta, panggung candi|600000||JAW;Bali Spirit Festival|Ubud, musik & yoga|1100000||BNT;Pesta Rakyat Toba|Danau Toba, musik batak|150000||SUM;Rhythm of Makassar|Makassar, panggung pantai|250000||SUL;Sorong Papua Fest|Sorong, budaya & musik|100000||PAP`},
+ bioskop:{n:"🎬 Bioskop",cl:[["Reguler",1],["Premiere",1.8],["IMAX / Dolby",2.2]],u:"/kursi",
+ d:`Grand Indonesia XXI|Jakarta Pusat|50000||JAW;CGV Pacific Place|Jakarta Selatan|60000||JAW;Cinépolis Lippo Plaza|Surabaya|45000||JAW;XXI Beachwalk|Bali, Kuta|55000||BNT;XXI Panakkukang|Makassar|40000||SUL;XXI Medan Fair|Medan|40000||SUM;XXI Plaza Balikpapan|Balikpapan|45000||KAL;XXI Jayapura Mall|Jayapura|50000||PAP;CGV Transmart Lampung|Bandar Lampung, Jl. Sultan Agung|45000||LPG;CGV Grand Mall Lampung|Bandar Lampung, lantai 3|45000||LPG;XXI Mall Boemi Kedaton|Bandar Lampung, Jl. Sultan Agung|40000||LPG;XXI Mal Kartini|Bandar Lampung, Tanjung Karang|40000||LPG;XXI OPI Mall|Palembang|40000||SUM;XXI Mega Mall|Batam|45000||SUM;XXI Transmart Pangkal Pinang|Bangka|40000||SUM;XXI Sun Plaza|Medan|45000||SUM;XXI SKA|Pekanbaru|40000||SUM`},
+ olahraga:{n:"⚽ Olahraga",cl:[["Tribun Ekonomi",1],["Tribun Utama",1.7],["VIP",3]],u:"/tiket",
+ d:`Timnas Indonesia|GBK Jakarta, laga kandang|250000||JAW;Persija vs Persib|Jakarta, Super League|200000||JAW;Bali United|Gianyar, Super League|120000||BNT;PSM Makassar|Stadion Andi Mattalatta|100000||SUL;Borneo FC|Samarinda, Super League|90000||KAL;Indonesia Masters|Istora Senayan, bulu tangkis|180000||JAW;Persipura Jayapura|Stadion Lukas Enembe|80000||PAP;Fun Run Akhir Tahun|Bandung, 10K|300000||JAW`},
+ hotel:{n:"🏨 Hotel & Vila",cl:[["Standar",1],["Deluxe",1.5],["Suite",2.6]],u:"/malam",
+ d:`Hotel Bintang 4 Jakarta|Sudirman, sarapan|850000||JAW;Hotel Malioboro|Yogyakarta, dekat stasiun|550000||JAW;Vila Ubud Pribadi|Bali, kolam renang|1800000||BNT;Resort Gili Trawangan|Lombok, tepi pantai|1500000||BNT;Hotel Kota Medan|Medan, pusat kota|600000||SUM;Hotel Balikpapan Bay|Kalimantan Timur, view laut|700000||KAL;Hotel Losari Makassar|Tepi Pantai Losari|750000||SUL;Eco Resort Raja Ampat|Papua Barat, over-water|2800000||PAP`},
+ rental:{n:"🚗 Sewa Mobil & Transfer",cl:[["Mobil + sopir",1],["Lepas kunci",.8],["Premium + sopir",1.8]],u:"/hari",
+ d:`Avanza / Xenia|Jakarta, 12 jam|650000||JAW;Innova Reborn|Bali, 10 jam|750000||BNT;Hiace 14 kursi|Yogyakarta, wisata|1400000||JAW;Transfer Bandara|Kualanamu - Medan|250000||SUM;Transfer Bandara|Sultan Hasanuddin - Makassar|200000||SUL;Mobil 4x4|Bromo, jeep sunrise|600000||JAW;Mobil + sopir|Balikpapan, 12 jam|700000||KAL;Mobil + sopir|Jayapura, 12 jam|900000||PAP;Avanza / Xenia|Bandar Lampung, 12 jam|550000||LPG;Transfer Bandara|Radin Inten II - Bandar Lampung|200000||LPG;Hiace 14 kursi|Lampung, wisata Pahawang & Kiluan|1300000||LPG;Mobil + sopir|Menggala - Bandar Lampung|900000||LPG`}
+};
+const DESC=new Set(["wisata","tiket","konser","bioskop","olahraga","hotel","rental"]);
+const PM={qris:["QRIS (semua e-wallet & m-banking)",0,"qr"],gopay:["GoPay",0,"ew"],ovo:["OVO",0,"ew"],dana:["DANA",0,"ew"],shopee:["ShopeePay",0,"ew"],linkaja:["LinkAja",0,"ew"],bca:["BCA Virtual Account",4000,"va","39"],mandiri:["Mandiri Virtual Account",4000,"va","88"],bni:["BNI Virtual Account",4000,"va","98"],bri:["BRI Virtual Account",4000,"va","26"],permata:["Permata Virtual Account",4000,"va","85"],manual:["Transfer Bank Manual (kode unik)",0,"tf"],card:["Kartu Kredit / Debit (Visa, Mastercard, JCB)",.029,"cc"],alfa:["Alfamart",5000,"st"],indo:["Indomaret",5000,"st"],paylater:["Kredivo / Akulaku (cicilan)",.02,"pl"]};
+const PG=[["Instan (QRIS & e-wallet)",["qris","gopay","ovo","dana","shopee","linkaja"]],["Transfer bank",["bca","mandiri","bni","bri","permata","manual"]],["Lainnya",["card","alfa","indo","paylater"]]];
+let TM;
+const rp=n=>"Rp"+Math.round(n).toLocaleString("id-ID");
+const PROMOS={AKHIR26:(t,c)=>Math.min(t*.15,300000),NATARU:(t,c)=>c.some(x=>x.cat=="pesawat"||x.cat=="kapal")?t*.10:0,LIBURAN:(t,c)=>c.some(x=>x.cat=="wisata"&&x.sub>1e6)?100000:0};
+const st={cat:"pesawat",is:"ALL",wish:new Set(),cart:[],promo:"",pm:"qris",nm:"",em:"",ph:""};
+const $=id=>document.getElementById(id);
+const items=Object.keys(CATS).map(k=>CATS[k].d.split(";").map(r=>{const[a,b,p,d,i]=r.split("|");return{cat:k,a,b,p:+p,d,i,id:k+a+b}})).flat();
+const dates=[];for(let i=0;i<30;i++){const x=new Date(2026,11,10+i);dates.push(x)}
+$("dt").innerHTML=dates.map((x,i)=>`<option value="${i}">${x.toLocaleDateString("id-ID",{weekday:"short",day:"numeric",month:"short",year:"numeric"})}${(x.getMonth()==11&&x.getDate()>=24)||x.getMonth()==0?" 🎄":""}</option>`).join("");
+function tabs(){$("tabs").innerHTML=Object.entries(CATS).map(([k,c])=>`<button role="tab" class="${k==st.cat?"on":""}" onclick="st.cat='${k}';render()">${c.n}</button>`).join("");
+ $("chips").innerHTML=["ALL",...Object.keys(IS)].map(k=>`<button class="${k==st.is?"on":""}" onclick="st.is='${k}';render()">${k=="ALL"?"Semua pulau":IS[k]}</button>`).join("")}
+function dis(p,cat){return cat=="pesawat"||cat=="kapal"?p*1.12:p*1.08}
+function render(){tabs();const q=$("q").value.toLowerCase(),c=CATS[st.cat];
+ let l=items.filter(x=>x.cat==st.cat&&(st.is=="ALL"||x.i==st.is||(st.is=="SUM"&&x.i=="LPG"))&&(x.a+" "+x.b).toLowerCase().includes(q));
+ const s=$("sort").value;if(s==1)l.sort((a,b)=>a.p-b.p);if(s==2)l.sort((a,b)=>b.p-a.p);
+ $("count").textContent=l.length+" pilihan ditemukan";
+ $("grid").innerHTML=l.length?l.map(x=>`<article class="it"><div style="display:flex;justify-content:space-between"><span class="tag">${IS[x.i]}</span><button class="heart" aria-label="Favorit" onclick="fav('${x.id}')">${st.wish.has(x.id)?"❤️":"🤍"}</button></div>
+ <h3>${DESC.has(st.cat)?x.a:x.a+" → "+x.b}</h3><div class="m">${DESC.has(st.cat)?x.b:"Durasi "+x.d+" · "+c.cl.length+" kelas"}</div>
+ <div class="row"><div class="pr"><s>${rp(dis(x.p,st.cat))}</s>${rp(x.p)}<small style="font:400 12px Figtree;color:var(--mut)"> ${c.u}</small></div><button class="btn" onclick="book('${x.id}')">Pesan</button></div></article>`).join(""):`<p>Tidak ada hasil. Coba kata kunci lain atau pilih "Semua pulau".</p>`}
+function fav(id){st.wish.has(id)?st.wish.delete(id):st.wish.add(id);$("wc").textContent=st.wish.size;render()}
+function openB(h){$("mb").innerHTML=h;$("ovb").classList.add("on")}
+function closeB(){$("ovb").classList.remove("on")}
+function book(id){const x=items.find(i=>i.id==id),c=CATS[x.cat];
+ openB(`<h2>${DESC.has(x.cat)?x.a:x.a+" → "+x.b}</h2><div class="f"><label>Kelas / pilihan<select id="bk" onchange="upd('${id}')">${c.cl.map((k,i)=>`<option value="${i}">${k[0]} – ${rp(x.p*k[1])}</option>`).join("")}</select></label>
+ <label>Tanggal<select id="bd">${dates.map((_,i)=>`<option value="${i}" ${i==$("dt").value?"selected":""}>${fmt(i)}</option>`).join("")}</select></label><label>${TR.has(x.cat)?"Jam berangkat":"Jam kunjungan / check-in"}<select id="bt">${(TR.has(x.cat)?TT:["10:00","14:00","19:00"]).map(t=>`<option>${t}</option>`).join("")}</select></label><label>Jumlah<input id="bn" type="number" min="1" max="9" value="1" oninput="upd('${id}')"></label><div class="tot"><span>Subtotal</span><b id="bs"></b></div></div>
+ <button class="btn" onclick="add('${id}')">Tambah ke keranjang</button> <button class="btn o" onclick="closeB()">Batal</button>`);upd(id)}
+function upd(id){const x=items.find(i=>i.id==id),k=CATS[x.cat].cl[$("bk").value][1];$("bs").textContent=rp(x.p*k*Math.max(1,+$("bn").value||1))}
+function add(id){const x=items.find(i=>i.id==id),k=CATS[x.cat].cl[$("bk").value],n=Math.max(1,Math.min(9,+$("bn").value||1));
+ st.cart.push({cat:x.cat,t:DESC.has(x.cat)?x.a:x.a+" → "+x.b,cls:k[0],n,sub:x.p*k[1]*n,date:fmt(+$("bd").value),di:+$("bd").value,time:$("bt").value,id:x.id,nav:navQ(x)});
+ $("cc").textContent=st.cart.length;closeB();openCart()}
+function calc(){const t=st.cart.reduce((a,b)=>a+b.sub,0),f=PROMOS[st.promo],d=f?f(t,st.cart):0,fm=PM[st.pm][1],mf=st.cart.length?(fm<1?Math.round((t-d)*fm):fm):0;return{t,d,fee:st.cart.length?5000:0,mf}}
+function esc(x){return String(x||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function grab(){if($("nm")){st.nm=$("nm").value;st.em=$("em").value;st.ph=$("ph").value}}
+function setPm(k){grab();st.pm=k;openCart()}
+function qr(seed){let h=0;for(const c of seed)h=(h*31+c.charCodeAt(0))>>>0;const n=25;let r="";
+for(let y=0;y<n;y++)for(let x=0;x<n;x++){const f=(a,b)=>x>=a&&x<a+7&&y>=b&&y<b+7;let on;
+if(f(0,0)||f(18,0)||f(0,18)){const ax=x%18,ay=y%18;on=!(ax>0&&ax<6&&ay>0&&ay<6)||(ax>1&&ax<5&&ay>1&&ay<5)}else{h=(h*1103515245+12345)>>>0;on=(h>>>16)&1}
+if(on)r+=`<rect x="${x}" y="${y}" width="1" height="1"/>`}
+return `<svg viewBox="-1 -1 27 27" width="190" height="190" role="img" aria-label="Kode QRIS" style="background:#fff;padding:6px;border-radius:8px"><g fill="#000">${r}</g></svg>`}
+function openCart(){grab();const{t,d,fee,mf}=calc();$("ovc").classList.add("on");
+ $("mc").innerHTML=`<div style="display:flex;justify-content:space-between"><h2>Keranjang</h2><button class="btn o" onclick="closeC()">Tutup</button></div>
+ ${st.cart.length?st.cart.map((c,i)=>`<div class="ci"><div><b>${c.t}</b><br><span class="m">${c.cls} · ${c.n}x · ${c.date}</span></div><div>${rp(c.sub)}<br><button class="heart" style="font-size:14px" onclick="st.cart.splice(${i},1);$('cc').textContent=st.cart.length;openCart()">Hapus</button></div></div>`).join(""):"<p>Keranjang kosong. Pilih tiket dulu, ya.</p>"}
+ <div class="f"><label>Kode promo<input id="pc" value="${st.promo}" placeholder="AKHIR26 / NATARU / LIBURAN"></label><button class="btn g" onclick="st.promo=$('pc').value.trim().toUpperCase();if(st.promo&&!PROMOS[st.promo]){alert('Kode tidak dikenal');st.promo=''}openCart()">Pakai promo</button>
+ ${st.promo&&!d?`<small style="color:var(--red)">Syarat kode ${st.promo} belum terpenuhi.</small>`:""}</div>
+ <div class="tot"><span>Subtotal</span><span>${rp(t)}</span></div><div class="tot"><span>Diskon</span><span>-${rp(d)}</span></div><div class="tot"><span>Biaya layanan</span><span>${rp(fee)}</span></div>${mf?`<div class="tot"><span>Biaya pembayaran</span><span>${rp(mf)}</span></div>`:""}<div class="tot" style="font-size:20px"><span>Total</span><span>${rp(t-d+fee+mf)}</span></div>
+ ${st.cart.length?`<div class="f"><input id="nm" placeholder="Nama sesuai identitas" value="${esc(st.nm)}"><input id="em" type="email" placeholder="Email" value="${esc(st.em)}"><input id="ph" type="tel" placeholder="No. HP / WhatsApp" value="${esc(st.ph)}"></div>
+ <h3 style="font-size:17px;margin:12px 0 2px">Metode pembayaran</h3>${PG.map(([g,ks])=>`<div class="m" style="margin-top:8px">${g}</div>`+ks.map(k=>`<label class="pm"><input type="radio" name="pm" ${st.pm==k?"checked":""} onchange="setPm('${k}')"><span>${PM[k][0]}</span><small>${PM[k][1]?(PM[k][1]<1?"+"+(PM[k][1]*100).toFixed(1).replace(".0","")+"%":"+"+rp(PM[k][1])):"Gratis"}</small></label>`).join("")).join("")}
+ <br><button class="btn" style="width:100%" onclick="pay()">Bayar ${rp(t-d+fee+mf)}</button>`:""}`}
+function closeC(){$("ovc").classList.remove("on")}
+function pay(){grab();const{t,d,fee,mf}=calc();
+ if(!st.nm.trim()||!/\S+@\S+/.test(st.em)||st.ph.replace(/\D/g,"").length<9){alert("Lengkapi nama, email, dan nomor HP yang valid.");return}
+ const m=PM[st.pm],kode="SN"+Math.random().toString(36).slice(2,8).toUpperCase(),uc=m[2]=="tf"?100+Math.floor(Math.random()*900):0,ph=st.ph.replace(/\D/g,"");
+ const o=window.ORD={kode,total:t-d+fee+mf+uc,m,items:st.cart.slice(),nm:st.nm.trim(),em:st.em.trim()};
+ const va=(m[3]||"")+ph.slice(-10).padStart(10,"0");let box="";
+ if(m[2]=="qr")box=`<div style="text-align:center">${qr(kode)}<p class="m">Buka aplikasi e-wallet atau m-banking apa pun, pilih Scan atau QRIS, lalu pindai kode ini.</p></div>`;
+ if(m[2]=="va")box=`<div class="tk"><div class="m">Nomor ${m[0]}</div><b style="font-size:22px;letter-spacing:1px">${va}</b> <button class="btn o" onclick="navigator.clipboard&&navigator.clipboard.writeText('${va}');this.textContent='Tersalin'">Salin</button><p class="m">Di ATM, m-banking, atau internet banking pilih Transfer lalu Virtual Account.</p></div>`;
+ if(m[2]=="tf")box=`<div class="tk"><div class="m">Transfer ke rekening BCA (contoh)</div><b style="font-size:20px">1234 5678 90</b><br>a.n. PT Swarna Nusa Wisata<p class="m">Transfer tepat ${rp(o.total)} (sudah termasuk kode unik ${uc}) agar terverifikasi otomatis.</p></div>`;
+ if(m[2]=="ew")box=`<div class="tk"><b>Cek aplikasi ${m[0]}</b><p class="m">Permintaan pembayaran dikirim ke nomor ${esc(st.ph)}. Buka aplikasi lalu setujui pembayaran.</p></div>`;
+ if(m[2]=="cc")box=`<div class="f"><input placeholder="Nomor kartu (demo)" inputmode="numeric" maxlength="19"><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><input placeholder="MM/YY"><input placeholder="CVV" maxlength="4"></div><small class="m">Mode demo: jangan masukkan data kartu asli.</small></div>`;
+ if(m[2]=="st"){const kd=(st.pm=="alfa"?"ALF":"IDM")+Math.floor(1e9+Math.random()*9e9);box=`<div class="tk"><div class="m">Kode pembayaran ${m[0]}</div><b style="font-size:22px">${kd}</b><p class="m">Tunjukkan kode ini ke kasir dan bayar tunai.</p></div>`}
+ if(m[2]=="pl")box=`<div class="tk"><b>Verifikasi ${m[0]}</b><p class="m">Pilih tenor 1, 3, 6, atau 12 bulan di aplikasi penyedia cicilan.</p></div>`;
+ openB(`<h2>Selesaikan pembayaran</h2><p class="m">Kode booking <b>${kode}</b> · ${m[0]}</p><div class="tot" style="font-size:22px"><span>Total</span><b>${rp(o.total)}</b></div><p>Bayar dalam <b id="tm">15:00</b></p>${box}<button class="btn" style="width:100%" onclick="paid()">Saya sudah bayar (simulasi)</button><button class="btn o" style="width:100%;margin-top:8px" onclick="clearInterval(TM);closeB();openCart()">Batalkan &amp; ubah pesanan</button>`);
+ closeC();let sec=900;clearInterval(TM);TM=setInterval(()=>{sec--;const e=$("tm");if(!e||sec<0){clearInterval(TM);if(e)e.textContent="Waktu habis";return}e.textContent=String(sec/60|0).padStart(2,"0")+":"+String(sec%60).padStart(2,"0")},1000)}
+function paid(){clearInterval(TM);const o=window.ORD;
+ if(!o.sv){o.sv=1;OR.unshift({kode:o.kode,pm:o.m[0],em:o.em,nm:o.nm,items:o.items.map(c=>({...c,s:"Aktif",seats:[]}))});sv();$("oc").textContent=OR.length;st.cart=[];st.promo="";$("cc").textContent=0}
+ openB(`<h2>Pembayaran berhasil 🎉</h2><p class="m">E-tiket dikirim ke ${esc(o.em)}. Kode booking <b>${o.kode}</b> · dibayar via ${o.m[0]}</p>${o.items.map(c=>`<div class="tk" style="display:flex;justify-content:space-between;gap:10px"><div><b>${esc(c.t)}</b><br>${c.cls} · ${c.n} pax<br>${c.date}<br>${esc(o.nm)}</div><div class="qr"></div></div>`).join("")}<div class="tot"><span>Total dibayar</span><b>${rp(o.total)}</b></div><button class="btn g" onclick="showOr()">Kelola pesanan</button> <button class="btn o" onclick="closeB()">Selesai</button>`)}
+function openWish(){const l=items.filter(x=>st.wish.has(x.id));openB(`<h2>Favorit</h2>${l.length?l.map(x=>`<div class="ci"><span>${x.a}${DESC.has(x.cat)?"":" → "+x.b}</span><b>${rp(x.p)}</b></div>`).join(""):"<p>Belum ada favorit. Ketuk ikon hati pada tiket.</p>"}<br><button class="btn o" onclick="closeB()">Tutup</button>`)}
+function tick(){let s=Math.max(0,(new Date(2027,0,1)-new Date())/1000|0);$("d").textContent=s/86400|0;$("h").textContent=s%86400/3600|0;$("mi").textContent=s%3600/60|0;$("s").textContent=s%60}
+
+const hs=s=>{let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))>>>0;return h},pad=n=>String(n).padStart(2,"0");
+const TT=["05:30","08:15","11:40","14:25","17:50","20:35"],TR=new Set(["pesawat","kereta","kapal","bus"]);
+let OR=[];try{OR=JSON.parse(localStorage.getItem("sn_or")||"[]")}catch(e){}
+function sv(){try{localStorage.setItem("sn_or",JSON.stringify(OR))}catch(e){}}
+function fmt(i){return dates[i].toLocaleDateString("id-ID",{weekday:"short",day:"numeric",month:"short",year:"numeric"})}
+function hrs(c){const d=new Date(dates[c.di]),t=c.time.split(":");d.setHours(+t[0],+t[1],0,0);return(d-Date.now())/36e5}
+function navQ(x){const m={pesawat:"Bandara "+x.a,kereta:"Stasiun "+x.a,kapal:"Pelabuhan "+x.a,bus:"Terminal bus "+x.a};return m[x.cat]||(x.cat=="rental"?x.b.split(",")[0]+" rental mobil":x.a+" "+x.b.split(",")[0])}
+const cut=h=>h>=168?10:h>=72?25:h>=24?50:75,stt=c=>c.s=="Aktif"&&hrs(c)<0?"Selesai":c.s;
+const back='<button class="btn o" onclick="showOr()">Kembali</button>';
+function showOr(f){f=f===undefined?(st.fk||""):f;st.fk=f;const l=OR.map((o,oi)=>[o,oi]).filter(([o])=>!f||o.kode.includes(f.toUpperCase()));
+ openB(`<h2>Pesanan saya</h2><div class="f" style="grid-template-columns:1fr auto"><input id="fk" placeholder="Cari kode booking (SNXXXX)" value="${esc(f)}"><button class="btn" onclick="showOr($('fk').value.trim())">Cari</button></div>
+ <label class="m"><input type="checkbox" ${st.demo?"checked":""} onchange="st.demo=this.checked;showOr()"> Mode demo: abaikan batas waktu check-in</label>
+ ${l.length?l.map(([o,oi])=>`<div class="tk"><div style="display:flex;justify-content:space-between"><b>${o.kode}</b><span class="m">${esc(o.pm)}</span></div>${o.items.map((c,ii)=>row(oi,ii,c)).join("")}</div>`).join(""):"<p>Belum ada pesanan. Pesan tiket dulu, lalu kelola di sini.</p>"}<button class="btn o" onclick="closeB()">Tutup</button>`)}
+function row(oi,ii,c){const s=stt(c),on=s=="Aktif"||s=="Check-in",b=(f,t,cl)=>`<button class="btn ${cl||"o"} sb" onclick="${f}(${oi},${ii})">${t}</button>`;
+ return `<div class="ci" style="display:block"><div style="display:flex;justify-content:space-between;gap:8px"><b>${esc(c.t)}</b><span class="tag">${s}</span></div><div class="m">${c.cls} · ${c.n} pax · ${fmt(c.di)}, ${c.time} · ${rp(c.sub)}${c.seats&&c.seats.length?" · Kursi "+c.seats.join(", "):""}</div>
+ ${on?b("tkv","E-tiket")+(s=="Aktif"?((TR.has(c.cat)||c.cat=="hotel")?b("ci","Check-in","g"):"")+b("rs","Ubah jadwal"):"")+`<a class="btn o sb" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(c.nav)}">Navigasi</a>`+b("cxc","Batalkan")+b("cxr","Refund"):`<div class="m">${esc(c.note||"")}</div>`}</div>`}
+function tkv(oi,ii){const o=OR[oi],c=o.items[ii],h=hs(o.kode+c.t),done=c.s=="Check-in",d=new Date(dates[c.di]),t=c.time.split(":");d.setHours(+t[0],+t[1]-45);
+ const g={pesawat:"Gate",kereta:"Peron",kapal:"Dermaga",bus:"Bay"}[c.cat];
+ openB(`<h2>${done&&TR.has(c.cat)?"Boarding pass":"E-tiket"}</h2><div class="tk" style="display:flex;justify-content:space-between;gap:10px"><div><b>${esc(c.t)}</b><br>${c.cls} · ${c.n} pax<br>${fmt(c.di)} · ${c.time}<br>${esc(o.nm)}${done&&c.seats.length?`<br>Kursi <b>${c.seats.join(", ")}</b>`:""}${done&&g?`<br>${g} <b>${h%12+1}</b> · boarding ${pad(d.getHours())}:${pad(d.getMinutes())}`:""}</div>${qr(o.kode+c.t+c.seats.join())}</div><p class="m">Kode booking ${o.kode}. ${done?"Tunjukkan QR ini saat naik atau masuk.":"Lakukan check-in online agar lebih cepat."}</p>${back}`)}
+function ci(oi,ii){const c=OR[oi].items[ii];
+ if(!st.demo&&hrs(c)>24){openB(`<h2>Check-in belum dibuka</h2><p>Check-in online dibuka 24 jam sebelum jadwal (${fmt(c.di)}, ${c.time}). Untuk mencoba fiturnya, aktifkan mode demo di halaman Pesanan.</p>${back}`);return}
+ if(!TR.has(c.cat)){c.s="Check-in";sv();tkv(oi,ii);return}
+ st.sel=[];seats(oi,ii)}
+function seats(oi,ii){const o=OR[oi],c=o.items[ii],cols=c.cat=="pesawat"?"ABC DEF":"AB CD";let g="";
+ for(let r=1;r<=10;r++)g+=`<div style="display:flex;gap:4px;margin:3px 0;justify-content:center"><span class="m" style="width:20px">${r}</span>`+[...cols].map(l=>{if(l==" ")return'<span style="width:16px"></span>';const k=r+l;return `<button class="seat${st.sel.includes(k)?" on":""}" ${hs(o.kode+c.t+k)%5==0?"disabled":""} onclick="pk(${oi},${ii},'${k}')">${l}</button>`}).join("")+"</div>";
+ openB(`<h2>Pilih kursi</h2><p class="m">${esc(c.t)}: pilih ${c.n} kursi (${st.sel.length}/${c.n}). Kursi redup sudah terisi.</p>${g}<br><button class="btn" ${st.sel.length==c.n?"":"disabled"} onclick="cf(${oi},${ii})">Konfirmasi check-in</button> <button class="btn o" onclick="showOr()">Batal</button>`)}
+function pk(oi,ii,k){const n=OR[oi].items[ii].n,i=st.sel.indexOf(k);if(i>=0)st.sel.splice(i,1);else if(st.sel.length<n)st.sel.push(k);seats(oi,ii)}
+function cf(oi,ii){const c=OR[oi].items[ii];c.seats=st.sel.slice();c.s="Check-in";sv();tkv(oi,ii)}
+function rs(oi,ii,nd,nt){const c=OR[oi].items[ii],h=hrs(c);
+ if(h<3||(c.rs||0)>=2){openB(`<h2>Jadwal tidak bisa diubah</h2><p>${h<3?"Perubahan ditutup 3 jam sebelum jadwal.":"Batas perubahan jadwal adalah 2 kali per tiket."}</p>${back}`);return}
+ nd=nd===undefined?c.di:nd;nt=nt||c.time;const fee=Math.max(25000,Math.round(c.sub*.075)),tm=TR.has(c.cat)?TT:["10:00","14:00","19:00"];
+ openB(`<h2>Ubah jadwal</h2><p class="m">${esc(c.t)} · ${c.cls}<br>Jadwal saat ini: ${fmt(c.di)}, ${c.time}</p><div class="f"><label>Tanggal baru<select onchange="rs(${oi},${ii},+this.value,'${nt}')">${dates.map((_,i)=>`<option value="${i}" ${i==nd?"selected":""}>${fmt(i)}</option>`).join("")}</select></label><label>Jam baru<select onchange="rs(${oi},${ii},${nd},this.value)">${tm.map(t=>`<option ${t==nt?"selected":""}>${t}</option>`).join("")}</select></label></div><div class="tot"><span>Biaya ubah jadwal</span><b>${rp(fee)}</b></div><p class="m">Biaya 7,5% dari harga tiket (minimal Rp25.000), ditagihkan ke ${esc(OR[oi].pm)}. Maksimal 2 kali perubahan.</p><button class="btn" onclick="rc(${oi},${ii},${nd},'${nt}',${fee})">Konfirmasi perubahan</button> <button class="btn o" onclick="showOr()">Batal</button>`)}
+function rc(oi,ii,nd,nt,fee){const c=OR[oi].items[ii];c.di=nd;c.time=nt;c.rs=(c.rs||0)+1;c.date=fmt(nd);sv();openB(`<h2>Jadwal diubah ✓</h2><p>Jadwal baru: ${fmt(nd)}, ${nt}. Biaya ${rp(fee)} ditagihkan.</p><button class="btn" onclick="tkv(${oi},${ii})">Lihat e-tiket</button>`)}
+const cxc=(a,b)=>cx(a,b,"cancel"),cxr=(a,b)=>cx(a,b,"refund");
+function cx(oi,ii,mode,rsn){const o=OR[oi],c=o.items[ii],R=[["Keperluan pribadi",null],["Sakit (surat dokter)",15],["Jadwal diubah/dibatalkan operator",0]];
+ rsn=rsn||0;let pc=cut(hrs(c));if(mode=="refund"&&R[rsn][1]!==null)pc=R[rsn][1];const amt=Math.round(c.sub*(100-pc)/100);
+ openB(`<h2>${mode=="cancel"?"Batalkan tiket":"Ajukan refund"}</h2><p class="m">${esc(c.t)} · ${c.cls} · ${fmt(c.di)}, ${c.time}</p>${mode=="refund"?`<label class="m">Alasan<select onchange="cx(${oi},${ii},'refund',+this.value)">${R.map((r,i)=>`<option value="${i}" ${i==rsn?"selected":""}>${r[0]}</option>`).join("")}</select></label>`:""}
+ <div class="tot"><span>Harga tiket</span><span>${rp(c.sub)}</span></div><div class="tot"><span>Potongan (${pc}%)</span><span>-${rp(c.sub-amt)}</span></div><div class="tot" style="font-size:20px"><span>Dana kembali</span><b>${rp(amt)}</b></div>
+ <p class="m">${mode=="cancel"?"Potongan: 10% (H-7 atau lebih), 25% (H-3 sampai H-6), 50% (H-1 sampai H-2), 75% (kurang dari 24 jam). Biaya layanan tidak dikembalikan.":"Refund dengan alasan khusus memerlukan verifikasi dokumen. Dana dikembalikan ke metode pembayaran awal."}</p>
+ <button class="btn" onclick="cxf(${oi},${ii},'${mode}',${amt})">Ya, ${mode=="cancel"?"batalkan tiket":"ajukan refund"}</button> <button class="btn o" onclick="showOr()">Kembali</button>`)}
+function cxf(oi,ii,mode,amt){const o=OR[oi],c=o.items[ii];c.s=mode=="cancel"?"Dibatalkan":"Refund diproses";c.note=`Dana ${rp(amt)} akan kembali ke ${o.pm} dalam 3–7 hari kerja.`;sv();showOr()}
+function sch(k,r,d){k=k||"pesawat";const l=items.filter(x=>x.cat==k);r=Math.min(r||0,l.length-1);d=d||0;const x=l[r],m=/(\d+)j(?: (\d+)m)?/.exec(x.d),dm=m?+m[1]*60+(+m[2]||0):0;
+ const rows=TT.map((t,i)=>{const sisa=hs(x.id+d+t)%40,q=t.split(":"),a=m?(+q[0]*60+ +q[1]+dm)%1440:null;
+ return `<div class="ci"><div><b>${t} → ${a===null?"—":pad(a/60|0)+":"+pad(a%60)}</b><br><span class="m">${x.d} · ${sisa==0?"Penuh":sisa<5?"Tinggal "+sisa+" kursi":"Sisa "+sisa+" kursi"}</span></div><div style="text-align:right"><b class="pr" style="font-size:16px">${rp(x.p*(.95+(i%3)*.05))}</b><br><button class="btn sb" ${sisa==0?"disabled":""} onclick="$('dt').value=${d};closeB();book('${x.id}')">${sisa==0?"Penuh":"Pesan"}</button></div></div>`}).join("");
+ openB(`<h2>Cek jadwal & ketersediaan</h2><div class="f"><select onchange="sch(this.value)">${[...TR].map(y=>`<option value="${y}" ${y==k?"selected":""}>${CATS[y].n}</option>`).join("")}</select><select onchange="sch('${k}',+this.value,${d})">${l.map((y,i)=>`<option value="${i}" ${i==r?"selected":""}>${y.a} → ${y.b}</option>`).join("")}</select><select onchange="sch('${k}',${r},+this.value)">${dates.map((_,i)=>`<option value="${i}" ${i==d?"selected":""}>${fmt(i)}</option>`).join("")}</select></div>${rows}<p class="m">Jadwal dan sisa kursi bersifat simulasi. Harga per orang, mulai dari kelas termurah.</p><button class="btn o" onclick="closeB()">Tutup</button>`)}
+$("oc").textContent=OR.length;
+["q","sort"].forEach(i=>$(i).addEventListener("input",render));
+$("ovb").onclick=e=>{if(e.target.id=="ovb")closeB()};$("ovc").onclick=e=>{if(e.target.id=="ovc")closeC()};
+tick();setInterval(tick,1000);render();
+</script>
+</body>
+</html>
